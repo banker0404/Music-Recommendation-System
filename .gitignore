@@ -1,0 +1,4 @@
+*.csv
+data/
+spotify_data.csv
+cleaned_music_data.csv
